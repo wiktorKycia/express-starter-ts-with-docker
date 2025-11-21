@@ -58,9 +58,31 @@ It includes configuration for **TypeScript**, **ESLint**, **Prettier**, and **No
 
 ---
 
-## 🧑‍🏫 Author
+## Prisma commands
 
-Paweł Palacz ([@ppoz21](https://github.com/ppoz21))
+```bash
+cd prisma
+```
+
+Set up the tables:
+
+```bash
+npx prisma migrate dev --name init
+```
+
+Generate prisma client:
+
+```bash
+npx prisma generate
+```
+
+---
+
+## 🧑‍🏫 Authors
+
+Paweł Palacz ([@ppoz21](https://github.com/ppoz21)) - creator of the template
+
+Me ([@wiktorKycia](https://github.com/wiktorKycia)) - forker, I added the docker and prisma configs
 
 Created for educational purposes.  
 Feel free to modify and expand it for your projects.
