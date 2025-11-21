@@ -65,11 +65,13 @@ cd prisma
 ```
 
 Set up the tables:
+
 ```bash
 npx prisma migrate dev --name init
 ```
 
 Generate prisma client:
+
 ```bash
 npx prisma generate
 ```
