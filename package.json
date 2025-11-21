@@ -34,7 +34,8 @@
     },
     "husky": {
         "hooks": {
-            "pre-commit": "npm run format && npm run lint:fix && git add -A",
+            "pre-commit": "npm run format && git add -A",
+            "pre-merge-commit": "npm run lint:fix",
             "pre-push": "npm run lint"
         }
     },
