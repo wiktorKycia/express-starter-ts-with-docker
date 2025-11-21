@@ -58,9 +58,11 @@ It includes configuration for **TypeScript**, **ESLint**, **Prettier**, and **No
 
 ---
 
-## 🧑‍🏫 Author
+## 🧑‍🏫 Authors
 
-Paweł Palacz ([@ppoz21](https://github.com/ppoz21))
+Paweł Palacz ([@ppoz21](https://github.com/ppoz21)) - creator of the template
+
+Me ([@wiktorKycia](https://github.com/wiktorKycia)) - forker, I added the docker and prisma configs
 
 Created for educational purposes.  
 Feel free to modify and expand it for your projects.
