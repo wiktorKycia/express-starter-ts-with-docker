@@ -58,6 +58,24 @@ It includes configuration for **TypeScript**, **ESLint**, **Prettier**, and **No
 
 ---
 
+## Prisma commands
+
+```bash
+cd prisma
+```
+
+Set up the tables:
+```bash
+npx prisma migrate dev --name init
+```
+
+Generate prisma client:
+```bash
+npx prisma generate
+```
+
+---
+
 ## 🧑‍🏫 Authors
 
 Paweł Palacz ([@ppoz21](https://github.com/ppoz21)) - creator of the template
